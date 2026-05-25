@@ -1,0 +1,253 @@
+@import './tokens.css';
+
+.journey-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+  background: var(--bg);
+}
+
+.slides-root {
+  position: absolute;
+  inset: 0;
+}
+
+.journey-slide {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(92vw, 56rem);
+  height: min(88dvh, 42rem);
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: none;
+}
+
+.journey-slide__inner {
+  width: 100%;
+  height: 100%;
+  padding: clamp(1.5rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(145deg, rgba(10, 10, 18, 0.95) 0%, rgba(5, 5, 8, 0.88) 100%);
+  border: 1px solid rgba(0, 255, 240, 0.25);
+  box-shadow: 0 0 40px rgba(0, 255, 240, 0.08), inset 0 0 60px rgba(255, 0, 170, 0.04);
+}
+
+.journey-slide--project .journey-slide__inner {
+  justify-content: flex-end;
+}
+
+.journey-slide__title {
+  font-family: var(--font-display);
+  margin: 0 0 1rem;
+  line-height: 1.1;
+}
+
+.journey-slide__title--hero {
+  font-size: clamp(3rem, 10vw, 6rem);
+  color: var(--neon-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.journey-slide__title--manifesto {
+  font-size: clamp(1.5rem, 4vw, 2.75rem);
+  color: var(--neon-lime);
+  max-width: 18ch;
+  text-shadow: 0 0 30px rgba(184, 255, 0, 0.4);
+}
+
+.journey-slide__title--contact {
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: var(--neon-magenta);
+  text-shadow: var(--glow-magenta);
+}
+
+.journey-slide--project .journey-slide__title {
+  font-size: clamp(1.75rem, 5vw, 3.5rem);
+  color: var(--neon-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.journey-slide__role {
+  color: var(--text-muted);
+  margin: 0 0 2rem;
+}
+
+.journey-slide__contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.journey-slide__scroll-hint {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--neon-magenta);
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.journey-slide__index {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  letter-spacing: 0.2em;
+  color: var(--neon-magenta);
+  margin: 0 0 1rem;
+}
+
+.journey-slide__desc {
+  font-size: clamp(0.875rem, 2vw, 1.05rem);
+  color: var(--text-muted);
+  max-width: 48ch;
+  margin: 0 0 1.5rem;
+  line-height: 1.7;
+}
+
+.journey-slide__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.journey-slide__tags .tag {
+  font-size: 0.7rem;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--neon-purple);
+  color: var(--neon-purple);
+}
+
+.journey-slide__links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.journey-slide__links a {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--neon-lime);
+}
+
+.journey-slide__links a:hover,
+.journey-slide__links a:focus-visible {
+  color: var(--neon-cyan);
+}
+
+.journey-slide__contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.journey-slide__contact-links a {
+  font-size: 1.1rem;
+}
+
+.journey-ui {
+  position: fixed;
+  z-index: 100;
+  pointer-events: none;
+}
+
+.journey-ui a {
+  pointer-events: auto;
+}
+
+.journey-ui-top {
+  top: 1rem;
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.journey-ui-bottom {
+  bottom: calc(1rem + var(--safe-bottom));
+  left: 1rem;
+  right: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.ui-link {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  text-decoration: none;
+  color: var(--neon-magenta);
+}
+
+.ui-link--cyan {
+  color: var(--neon-cyan);
+}
+
+.counter {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--neon-cyan);
+  text-shadow: var(--glow-cyan);
+}
+
+.motion-banner {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 200;
+  padding: 0.75rem 1rem;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--neon-magenta);
+  text-align: center;
+  font-size: 0.875rem;
+}
+
+.scroll-driver {
+  position: relative;
+  z-index: 2;
+  pointer-events: auto;
+}
+
+.scroll-driver section {
+  min-height: 100dvh;
+  scroll-snap-align: start;
+}
+
+html {
+  scroll-snap-type: y mandatory;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .journey-slide {
+    transition: none;
+  }
+  .journey-slide__scroll-hint {
+    animation: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .journey-slide {
+    width: 94vw;
+    height: 86dvh;
+  }
+}

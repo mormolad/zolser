@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Zolser — портфолио разработчика. Scroll-journey с карточками проектов по спирали золотого сечения."
+    />
+    <meta property="og:title" content="Zolser — Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Design · Build · Ship — портфолио разработчика"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="alternate" href="/accessible.html" title="Доступная версия" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Zolser — Developer Portfolio</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#scroll-content">Перейти к контенту</a>
+
+    <div id="motion-banner" class="motion-banner" hidden>
+      Обнаружена настройка «уменьшить движение».
+      <a href="/accessible.html">Открыть доступную версию</a>
+    </div>
+
+    <div class="journey-stage">
+      <div id="slides-root" class="slides-root"></div>
+    </div>
+
+    <div class="journey-ui journey-ui-top">
+      <a href="/accessible.html" class="ui-link">Доступная версия</a>
+      <a href="/hypercube.html" class="ui-link ui-link--cyan">3D гиперкуб</a>
+    </div>
+    <div class="journey-ui journey-ui-bottom">
+      <span id="counter" class="counter" aria-hidden="true"></span>
+    </div>
+
+    <div id="sr-project" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <main id="scroll-content" class="scroll-driver">
+      <section data-section="intro"></section>
+      <section data-section="manifesto"></section>
+      <section data-section="project" data-index="0"></section>
+      <section data-section="project" data-index="1"></section>
+      <section data-section="project" data-index="2"></section>
+      <section data-section="project" data-index="3"></section>
+      <section data-section="project" data-index="4"></section>
+      <section data-section="project" data-index="5"></section>
+      <section data-section="project" data-index="6"></section>
+      <section data-section="contact"></section>
+    </main>
+
+    <script type="module" src="/src/journey/main.ts"></script>
+  </body>
+</html>

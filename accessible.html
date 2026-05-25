@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Zolser — портфолио разработчика. Доступная версия со списком проектов."
+    />
+    <meta property="og:title" content="Zolser — Developer Portfolio (Accessible)" />
+    <meta property="og:description" content="Доступная версия портфолио разработчика" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Zolser — Портфолио (доступная версия)</title>
+  </head>
+  <body class="accessible-page">
+    <a class="skip-link" href="#main">Перейти к контенту</a>
+
+    <header class="accessible-header">
+      <h1 id="site-name">Zolser</h1>
+      <p class="role" id="site-role">Разработчик</p>
+    </header>
+
+    <nav class="accessible-nav" aria-label="Навигация">
+      <ul>
+        <li><a href="#about">О себе</a></li>
+        <li><a href="#projects">Проекты</a></li>
+        <li><a href="#contact">Контакт</a></li>
+        <li><a href="/">Главная</a></li>
+        <li><a href="/hypercube.html">3D гиперкуб</a></li>
+      </ul>
+    </nav>
+
+    <main id="main" class="accessible-main">
+      <section id="about" class="about-section">
+        <h2>О себе</h2>
+        <p id="about-text">Загрузка…</p>
+      </section>
+
+      <section id="projects" class="projects-section">
+        <h2>Проекты</h2>
+        <ol id="projects-list" class="projects-list"></ol>
+      </section>
+
+      <section id="contact" class="contact-section">
+        <h2>Контакт</h2>
+        <ul>
+          <li><a id="contact-email" href="mailto:hello@zolser.dev">hello@zolser.dev</a></li>
+          <li><a id="contact-telegram" href="https://t.me/zolser">Telegram</a></li>
+          <li><a id="contact-github" href="https://github.com/zolser">GitHub</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="accessible-footer">
+      <p><a href="/">Вернуться на главную</a> · <a href="/hypercube.html">3D гиперкуб</a></p>
+    </footer>
+
+    <script type="module" src="/src/accessible/main.ts"></script>
+  </body>
+</html>

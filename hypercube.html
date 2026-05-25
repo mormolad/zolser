@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Zolser — экспериментальный 3D scroll-journey с гиперкубом на Three.js"
+    />
+    <meta property="og:title" content="Zolser — Hypercube 3D" />
+    <meta
+      property="og:description"
+      content="3D портфолио: гиперкуб, Z-zoom при скролле, неоновый стиль"
+    />
+    <meta property="og:type" content="website" />
+    <link rel="alternate" href="/accessible.html" title="Доступная версия" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Orbitron:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Zolser — 3D Hypercube</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к контенту</a>
+
+    <div id="motion-banner" class="motion-banner" hidden>
+      Обнаружена настройка «уменьшить движение».
+      <a href="/accessible.html">Открыть доступную версию</a>
+    </div>
+
+    <canvas id="webgl" aria-hidden="true"></canvas>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <div class="experience-ui ui-top">
+      <a href="/" class="a11y-link">← Главная</a>
+      <a href="/accessible.html" class="a11y-link">Доступная версия</a>
+    </div>
+    <div class="experience-ui ui-bottom">
+      <span id="counter" class="counter" aria-hidden="true"></span>
+    </div>
+
+    <div id="sr-project" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+    <main id="main" class="scroll-main">
+      <section class="scroll-section section-intro" data-section="intro">
+        <h1>Hypercube.</h1>
+        <p class="role">3D · WebGL · Scroll</p>
+        <div class="contacts">
+          <a href="/">← Главная</a>
+          <a href="/accessible.html">Доступная версия</a>
+        </div>
+        <p class="scroll-hint">Scroll</p>
+      </section>
+
+      <section class="scroll-section section-manifesto" data-section="manifesto">
+        <h2>Design · Prototype · Code</h2>
+        <p>
+          Гиперкуб как primary UI. Скролл приближает камеру по оси Z, проекты появляются на
+          ближайшей грани.
+        </p>
+      </section>
+
+      <section class="scroll-section section-project" data-section="project" data-index="0">
+        <div class="project-meta"><h2>Проект 1</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="1">
+        <div class="project-meta"><h2>Проект 2</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="2">
+        <div class="project-meta"><h2>Проект 3</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="3">
+        <div class="project-meta"><h2>Проект 4</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="4">
+        <div class="project-meta"><h2>Проект 5</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="5">
+        <div class="project-meta"><h2>Проект 6</h2></div>
+      </section>
+      <section class="scroll-section section-project" data-section="project" data-index="6">
+        <div class="project-meta"><h2>Проект 7</h2></div>
+      </section>
+
+      <section class="scroll-section section-contact" data-section="contact">
+        <h2>Контакт</h2>
+        <p>Доступен для интересных проектов.</p>
+        <div class="contact-links">
+          <a href="mailto:hello@zolser.dev">hello@zolser.dev</a>
+          <a href="https://t.me/zolser" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://github.com/zolser" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/experience/main.ts"></script>
+  </body>
+</html>
